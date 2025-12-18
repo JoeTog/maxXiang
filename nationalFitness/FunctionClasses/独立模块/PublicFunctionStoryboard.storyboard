@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="yXN-q3-t0v">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--News View Controller-->
+        <scene sceneID="dDR-R1-Ssv">
+            <objects>
+                <viewController storyboardIdentifier="NewsViewController" id="ogv-lc-r8X" customClass="NewsViewController" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="EYU-9V-kg7"/>
+                        <viewControllerLayoutGuide type="bottom" id="ex1-Hw-eb9"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="m1w-tG-zL7">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="ekm-tJ-FMp">
+                                <rect key="frame" x="0.0" y="44" width="375" height="623"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                <color key="separatorColor" white="0.66666666666666663" alpha="1" colorSpace="calibratedWhite"/>
+                                <inset key="separatorInset" minX="10" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                <connections>
+                                    <outlet property="dataSource" destination="ogv-lc-r8X" id="f2y-PS-tl3"/>
+                                    <outlet property="delegate" destination="ogv-lc-r8X" id="pQ2-u5-Bx5"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="ex1-Hw-eb9" firstAttribute="top" secondItem="ekm-tJ-FMp" secondAttribute="bottom" id="UP4-Mc-aYA"/>
+                            <constraint firstAttribute="trailing" secondItem="ekm-tJ-FMp" secondAttribute="trailing" id="hDi-G1-FNf"/>
+                            <constraint firstItem="ekm-tJ-FMp" firstAttribute="top" secondItem="EYU-9V-kg7" secondAttribute="bottom" id="mfl-AE-aBk"/>
+                            <constraint firstItem="ekm-tJ-FMp" firstAttribute="leading" secondItem="m1w-tG-zL7" secondAttribute="leading" id="pFi-zL-QBp"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="SHY-T3-zIt"/>
+                    <connections>
+                        <outlet property="newsTableV" destination="ekm-tJ-FMp" id="1Ai-RB-vXm"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="qpK-IG-WaM" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="760.79999999999995" y="-108.39580209895054"/>
+        </scene>
+        <!--Fbase Nav View Controller-->
+        <scene sceneID="6tQ-Vx-oVn">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="nGR-W8-fjU" customClass="NFbaseNavViewController" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Epy-86-etQ">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="ogv-lc-r8X" kind="relationship" relationship="rootViewController" id="fG0-nZ-qae"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Uoi-Q1-fDS" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-178.40000000000001" y="-108.39580209895054"/>
+        </scene>
+        <!--Service View Controller-->
+        <scene sceneID="Xsn-3c-9Cb">
+            <objects>
+                <viewController storyboardIdentifier="ServiceViewController" id="mIg-4w-Pe7" customClass="ServiceViewController" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="HMq-lw-i0Y"/>
+                        <viewControllerLayoutGuide type="bottom" id="50q-r8-vGz"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="S6A-E8-vAX">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bKi-nY-htJ">
+                                <rect key="frame" x="0.0" y="50" width="375" height="44"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f50-iF-Q9T">
+                                        <rect key="frame" x="16" y="6" width="50" height="32"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="32" id="AXq-G9-jKN"/>
+                                            <constraint firstAttribute="width" constant="50" id="CVd-1N-CpB"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <state key="normal" title="返回" image="button:f50-iF-Q9T:image">
+                                            <color key="titleColor" red="0.31372549020000001" green="0.20784313730000001" blue="0.21176470589999999" alpha="1" colorSpace="calibratedRGB"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="backBtnClick:" destination="mIg-4w-Pe7" eventType="touchUpInside" id="bIg-pW-QEN"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="主播管家服务条款" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DTo-8e-7rT">
+                                        <rect key="frame" x="98" y="8.5" width="179" height="27"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                <constraints>
+                                    <constraint firstItem="DTo-8e-7rT" firstAttribute="centerX" secondItem="bKi-nY-htJ" secondAttribute="centerX" id="Lu6-zV-z3O"/>
+                                    <constraint firstItem="f50-iF-Q9T" firstAttribute="leading" secondItem="bKi-nY-htJ" secondAttribute="leading" constant="16" id="MHW-Sp-nat"/>
+                                    <constraint firstItem="DTo-8e-7rT" firstAttribute="centerY" secondItem="bKi-nY-htJ" secondAttribute="centerY" id="NHn-TD-cjn"/>
+                                    <constraint firstAttribute="height" constant="44" id="hBN-zY-cPW"/>
+                                    <constraint firstItem="f50-iF-Q9T" firstAttribute="centerY" secondItem="bKi-nY-htJ" secondAttribute="centerY" id="vM9-PX-9dL"/>
+                                </constraints>
+                            </view>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" text="奥体中心APP服务条款" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="f8O-5D-IdG">
+                                <rect key="frame" x="10" y="104" width="355" height="553"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                <color key="textColor" red="0.33333333333333331" green="0.33333333333333331" blue="0.33333333333333331" alpha="1" colorSpace="calibratedRGB"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="f8O-5D-IdG" secondAttribute="trailing" constant="10" id="BJf-zP-RE9"/>
+                            <constraint firstItem="50q-r8-vGz" firstAttribute="top" secondItem="f8O-5D-IdG" secondAttribute="bottom" constant="10" id="FEd-2Z-fx9"/>
+                            <constraint firstAttribute="trailing" secondItem="bKi-nY-htJ" secondAttribute="trailing" id="RNl-8f-Wbh"/>
+                            <constraint firstItem="f8O-5D-IdG" firstAttribute="top" secondItem="HMq-lw-i0Y" secondAttribute="bottom" constant="60" id="iHc-LF-eRu"/>
+                            <constraint firstItem="bKi-nY-htJ" firstAttribute="leading" secondItem="S6A-E8-vAX" secondAttribute="leading" id="tVe-tN-WjD"/>
+                            <constraint firstItem="bKi-nY-htJ" firstAttribute="top" secondItem="HMq-lw-i0Y" secondAttribute="bottom" constant="6" id="w0R-Do-iFa"/>
+                            <constraint firstItem="f8O-5D-IdG" firstAttribute="leading" secondItem="S6A-E8-vAX" secondAttribute="leading" constant="10" id="xqn-fE-NYN"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="TOx-lP-1Mg"/>
+                    <connections>
+                        <outlet property="backBtn" destination="f50-iF-Q9T" id="fUv-t6-ymf"/>
+                        <outlet property="serviceTextView" destination="f8O-5D-IdG" id="CMa-1m-u2y"/>
+                        <outlet property="topView" destination="bKi-nY-htJ" id="BEc-V9-8rW"/>
+                        <outlet property="webViewTopConstaint" destination="iHc-LF-eRu" id="zpn-6a-lwU"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7pt-9P-hKz" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="760.79999999999995" y="545.57721139430294"/>
+        </scene>
+        <!--Fbase Nav View Controller-->
+        <scene sceneID="vhv-ty-VRJ">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="yXN-q3-t0v" customClass="NFbaseNavViewController" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="rSi-s8-1J7">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="mIg-4w-Pe7" kind="relationship" relationship="rootViewController" id="ZTf-GU-nxc"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="4ZK-in-lIz" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-178.40000000000001" y="545.57721139430294"/>
+        </scene>
+        <!--Opinion Request View Controller-->
+        <scene sceneID="ice-xW-rhB">
+            <objects>
+                <viewController storyboardIdentifier="OpinionRequestViewController" id="09t-nz-GnB" customClass="OpinionRequestViewController" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="MSU-yd-5rl"/>
+                        <viewControllerLayoutGuide type="bottom" id="O0X-YX-Icu"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="ppU-wP-4yX">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="gi4-Tz-dQB">
+                                <rect key="frame" x="10" y="54" width="355" height="603"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                <connections>
+                                    <outlet property="delegate" destination="09t-nz-GnB" id="HBH-cK-I93"/>
+                                </connections>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="说点什么吧......" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8oW-Vs-hvc">
+                                <rect key="frame" x="20" y="60" width="108.5" height="19.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="calibratedWhite"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="8oW-Vs-hvc" firstAttribute="top" secondItem="MSU-yd-5rl" secondAttribute="bottom" constant="16" id="43x-GG-PVn"/>
+                            <constraint firstItem="O0X-YX-Icu" firstAttribute="top" secondItem="gi4-Tz-dQB" secondAttribute="bottom" constant="10" id="4gV-cf-LNL"/>
+                            <constraint firstItem="8oW-Vs-hvc" firstAttribute="leading" secondItem="ppU-wP-4yX" secondAttribute="leading" constant="20" id="EiW-ir-jOG"/>
+                            <constraint firstAttribute="trailing" secondItem="gi4-Tz-dQB" secondAttribute="trailing" constant="10" id="Eno-hl-0Is"/>
+                            <constraint firstItem="gi4-Tz-dQB" firstAttribute="top" secondItem="MSU-yd-5rl" secondAttribute="bottom" constant="10" id="V5z-s0-qwe"/>
+                            <constraint firstItem="gi4-Tz-dQB" firstAttribute="leading" secondItem="ppU-wP-4yX" secondAttribute="leading" constant="10" id="zs6-h6-c46"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="C3H-2P-1Lg"/>
+                    <connections>
+                        <outlet property="textLabel" destination="8oW-Vs-hvc" id="fc3-Sx-MJX"/>
+                        <outlet property="textV" destination="gi4-Tz-dQB" id="96x-x8-BE8"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ts2-5x-9s2" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="760.79999999999995" y="1222.0389805097452"/>
+        </scene>
+        <!--Show Text View Controller-->
+        <scene sceneID="Fxe-rp-8ah">
+            <objects>
+                <viewController storyboardIdentifier="ShowTextViewController" id="OVG-Te-W0p" customClass="ShowTextViewController" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="wBA-oJ-3Y1"/>
+                        <viewControllerLayoutGuide type="bottom" id="TtH-Fw-RYU"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="2rO-0o-5Dh">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="xTh-NP-Ok3">
+                                <rect key="frame" x="26" y="54" width="323" height="603"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailingMargin" secondItem="xTh-NP-Ok3" secondAttribute="trailing" constant="10" id="8ha-50-7mL"/>
+                            <constraint firstItem="xTh-NP-Ok3" firstAttribute="top" secondItem="wBA-oJ-3Y1" secondAttribute="bottom" constant="10" id="9EG-cu-f4D"/>
+                            <constraint firstItem="xTh-NP-Ok3" firstAttribute="leading" secondItem="2rO-0o-5Dh" secondAttribute="leadingMargin" constant="10" id="PPx-M5-7Nl"/>
+                            <constraint firstItem="TtH-Fw-RYU" firstAttribute="top" secondItem="xTh-NP-Ok3" secondAttribute="bottom" constant="10" id="fh8-OF-CoS"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="aEa-mN-e9u"/>
+                    <connections>
+                        <outlet property="textV" destination="xTh-NP-Ok3" id="Qyq-Jv-LAB"/>
+                        <outlet property="textVieww" destination="xTh-NP-Ok3" id="S92-oM-9Tn"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="9u1-cr-Bve" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1717.5999999999999" y="1890.4047976011996"/>
+        </scene>
+        <!--Fbase Nav View Controller-->
+        <scene sceneID="Vnd-Et-SkH">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="kyo-L9-D5I" customClass="NFbaseNavViewController" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="YQV-sk-hWQ">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="09t-nz-GnB" kind="relationship" relationship="rootViewController" id="Vrs-fG-jDV"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="6mL-iM-q3R" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-178.40000000000001" y="1221.1394302848576"/>
+        </scene>
+        <!--Fbase Nav View Controller-->
+        <scene sceneID="n2N-Ce-7uq">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="L0p-HC-0Gr" customClass="NFbaseNavViewController" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="tEf-gV-qqH">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="OVG-Te-W0p" kind="relationship" relationship="rootViewController" id="6sV-lh-H0m"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="a8D-mf-deQ" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="776.79999999999995" y="1889.5052473763119"/>
+        </scene>
+        <!--Tulong View Controller-->
+        <scene sceneID="HR9-aW-zJC">
+            <objects>
+                <viewController storyboardIdentifier="tulongViewController" id="zgw-SY-FJn" customClass="tulongViewController" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="Xml-Ve-OcB"/>
+                        <viewControllerLayoutGuide type="bottom" id="8ke-Rr-6HT"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="4GN-gr-QXi">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="i1S-jB-7H9" customClass="FMLinkLabel">
+                                <rect key="frame" x="10" y="556" width="355" height="37"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="37" id="KXU-CU-F0m"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JRg-pi-GNh" customClass="FMLinkLabel">
+                                <rect key="frame" x="10" y="593" width="355" height="37"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dcI-Li-Wkg" customClass="FMLinkLabel">
+                                <rect key="frame" x="10" y="630" width="355" height="37"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yAH-h4-fAz" customClass="FMLinkLabel">
+                                <rect key="frame" x="0.0" y="506" width="375" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="zdI-sU-eUH"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="JRg-pi-GNh" firstAttribute="height" secondItem="i1S-jB-7H9" secondAttribute="height" id="1ba-71-pNN"/>
+                            <constraint firstItem="yAH-h4-fAz" firstAttribute="leading" secondItem="4GN-gr-QXi" secondAttribute="leading" id="6pa-e3-lNG"/>
+                            <constraint firstItem="JRg-pi-GNh" firstAttribute="top" secondItem="i1S-jB-7H9" secondAttribute="bottom" id="NNf-jV-vUz"/>
+                            <constraint firstAttribute="trailing" secondItem="i1S-jB-7H9" secondAttribute="trailing" constant="10" id="RmV-FN-qpG"/>
+                            <constraint firstItem="i1S-jB-7H9" firstAttribute="leading" secondItem="4GN-gr-QXi" secondAttribute="leading" constant="10" id="VTg-Uy-bBi"/>
+                            <constraint firstItem="JRg-pi-GNh" firstAttribute="leading" secondItem="4GN-gr-QXi" secondAttribute="leading" constant="10" id="X3B-9X-xnW"/>
+                            <constraint firstItem="i1S-jB-7H9" firstAttribute="top" secondItem="yAH-h4-fAz" secondAttribute="bottom" id="YNN-O5-fDe"/>
+                            <constraint firstItem="dcI-Li-Wkg" firstAttribute="leading" secondItem="4GN-gr-QXi" secondAttribute="leading" constant="10" id="bIq-zf-CDI"/>
+                            <constraint firstItem="dcI-Li-Wkg" firstAttribute="top" secondItem="JRg-pi-GNh" secondAttribute="bottom" id="mbA-EA-CH9"/>
+                            <constraint firstItem="8ke-Rr-6HT" firstAttribute="top" secondItem="dcI-Li-Wkg" secondAttribute="bottom" id="oCp-dE-SNI"/>
+                            <constraint firstAttribute="trailing" secondItem="yAH-h4-fAz" secondAttribute="trailing" id="pDc-oB-Zbf"/>
+                            <constraint firstItem="dcI-Li-Wkg" firstAttribute="height" secondItem="i1S-jB-7H9" secondAttribute="height" id="sTv-Yf-WRR"/>
+                            <constraint firstAttribute="trailing" secondItem="dcI-Li-Wkg" secondAttribute="trailing" constant="10" id="thu-hn-Fua"/>
+                            <constraint firstAttribute="trailing" secondItem="JRg-pi-GNh" secondAttribute="trailing" constant="10" id="yTB-rc-dt1"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="AFB-BL-xFg"/>
+                    <connections>
+                        <outlet property="fffirstlabel" destination="yAH-h4-fAz" id="HPu-Fr-cVj"/>
+                        <outlet property="firstLabel" destination="i1S-jB-7H9" id="V3c-iT-NNt"/>
+                        <outlet property="secondlabel" destination="JRg-pi-GNh" id="KZL-xH-tMw"/>
+                        <outlet property="thirdlabel" destination="dcI-Li-Wkg" id="ZRS-kT-ODK"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fOV-aN-boY" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-164" y="1943"/>
+        </scene>
+        <!--Fbase Nav View Controller-->
+        <scene sceneID="cwp-PF-i3a">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="J3t-mq-6eF" customClass="NFbaseNavViewController" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Q1G-Xq-DxV">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="zgw-SY-FJn" kind="relationship" relationship="rootViewController" id="vMz-MU-Sk3"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="j8P-uz-Uh6" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-999" y="1943"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="button:f50-iF-Q9T:image" width="9" height="15">
+            <mutableData key="keyedArchiveRepresentation">
+YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05T
+S2V5ZWRBcmNoaXZlctEICVRyb290gAGvEBELDBkaHxQkKSoxNDdBSUpOUVUkbnVsbNYNDg8QERITFBUW
+FxhWTlNTaXplXk5TUmVzaXppbmdNb2RlViRjbGFzc1xOU0ltYWdlRmxhZ3NWTlNSZXBzV05TQ29sb3KA
+AhAAgBASIMAAAIADgAtXezksIDE1fdIbDxweWk5TLm9iamVjdHOhHYAEgArSGw8gI6IhIoAFgAaACdMP
+JSYnKBRfEBROU1RJRkZSZXByZXNlbnRhdGlvbl8QGU5TSW50ZXJuYWxMYXlvdXREaXJlY3Rpb26ACIAH
+TxEK0k1NACoAAAIkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKioqKi/v7+/AAAAAAAAAAAAAAAA
+AAAAAAAAAAAEBAQElJSUlOLi4uJAQEBAAAAAAAAAAAAAAAAAAAAAAAYGBgaampqa4ODg4DAwMDAAAAAA
+AAAAAAAAAAAAAAAACAgICKWlpaXf39/fKCgoKAAAAAAAAAAAAAAAAAAAAAALCwsLra2trdfX19cjIyMj
+AAAAAAAAAAAAAAAAAAAAAA8PDw+7u7u70tLS0iIiIiIAAAAAAAAAAAAAAAAAAAAAGhoaGrW1tbXHx8fH
+GRkZGQAAAAAAAAAAAAAAAAAAAAAAAAAAnZ2dnfv7+/ssLCwsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+GhoaGrW1tbXHx8fHGBgYGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8PDw+7u7u70tLS0iIiIiIAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAALCwsLra2trdfX19cjIyMjAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+CAgICKWlpaXf39/fKCgoKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcHBweampqa4ODg4DAwMDAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQElJSUlOHh4eFAQEBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAKioqKi/v7+/ABABAAADAAAAAQAJAAABAQADAAAAAQAPAAABAgADAAAABAAAAuoBAwADAAAAAQAB
+AAABBgADAAAAAQACAAABCgADAAAAAQABAAABEQAEAAAAAQAAAAgBEgADAAAAAQABAAABFQADAAAAAQAE
+AAABFgADAAAAAQAPAAABFwAEAAAAAQAAAhwBHAADAAAAAQABAAABKAADAAAAAQACAAABUgADAAAAAQAB
+AAABUwADAAAABAAAAvKHcwAHAAAH2AAAAvoAAAAAAAgACAAIAAgAAQABAAEAAQAAB9hhcHBsAiAAAG1u
+dHJSR0IgWFlaIAfZAAIAGQALABoAC2Fjc3BBUFBMAAAAAGFwcGwAAAAAAAAAAAAAAAAAAAAAAAD21gAB
+AAAAANMtYXBwbAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC2Rl
+c2MAAAEIAAAAb2RzY20AAAF4AAAFnGNwcnQAAAcUAAAAOHd0cHQAAAdMAAAAFHJYWVoAAAdgAAAAFGdY
+WVoAAAd0AAAAFGJYWVoAAAeIAAAAFHJUUkMAAAecAAAADmNoYWQAAAesAAAALGJUUkMAAAecAAAADmdU
+UkMAAAecAAAADmRlc2MAAAAAAAAAFEdlbmVyaWMgUkdCIFByb2ZpbGUAAAAAAAAAAAAAABRHZW5lcmlj
+IFJHQiBQcm9maWxlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AABtbHVjAAAAAAAAAB8AAAAMc2tTSwAAACgAAAGEZGFESwAAAC4AAAGsY2FFUwAAACQAAAHadmlWTgAA
+ACQAAAH+cHRCUgAAACYAAAIidWtVQQAAACoAAAJIZnJGVQAAACgAAAJyaHVIVQAAACgAAAKaemhUVwAA
+ABYAAALCbmJOTwAAACYAAALYY3NDWgAAACIAAAL+aGVJTAAAAB4AAAMgaXRJVAAAACgAAAM+cm9STwAA
+ACQAAANmZGVERQAAACwAAAOKa29LUgAAABYAAAO2c3ZTRQAAACYAAALYemhDTgAAABYAAAPMamFKUAAA
+ABoAAAPiZWxHUgAAACIAAAP8cHRQTwAAACYAAAQebmxOTAAAACgAAAREZXNFUwAAACYAAAQedGhUSAAA
+ACQAAARsdHJUUgAAACIAAASQZmlGSQAAACgAAASyaHJIUgAAACgAAATacGxQTAAAACwAAAUCcnVSVQAA
+ACIAAAUuYXJFRwAAACYAAAVQZW5VUwAAACYAAAV2AFYBYQBlAG8AYgBlAGMAbgD9ACAAUgBHAEIAIABw
+AHIAbwBmAGkAbABHAGUAbgBlAHIAZQBsACAAUgBHAEIALQBiAGUAcwBrAHIAaQB2AGUAbABzAGUAUABl
+AHIAZgBpAGwAIABSAEcAQgAgAGcAZQBuAOgAcgBpAGMAQx6lAHUAIABoAOwAbgBoACAAUgBHAEIAIABD
+AGgAdQBuAGcAUABlAHIAZgBpAGwAIABSAEcAQgAgAEcAZQBuAOkAcgBpAGMAbwQXBDAEMwQwBDsETAQ9
+BDgEOQAgBD8EQAQ+BEQEMAQ5BDsAIABSAEcAQgBQAHIAbwBmAGkAbAAgAGcA6QBuAOkAcgBpAHEAdQBl
+ACAAUgBWAEIAwQBsAHQAYQBsAOEAbgBvAHMAIABSAEcAQgAgAHAAcgBvAGYAaQBskBp1KAAgAFIARwBC
+ACCCcl9pY8+P8ABHAGUAbgBlAHIAaQBzAGsAIABSAEcAQgAtAHAAcgBvAGYAaQBsAE8AYgBlAGMAbgD9
+ACAAUgBHAEIAIABwAHIAbwBmAGkAbAXkBegF1QXkBdkF3AAgAFIARwBCACAF2wXcBdwF2QBQAHIAbwBm
+AGkAbABvACAAUgBHAEIAIABnAGUAbgBlAHIAaQBjAG8AUAByAG8AZgBpAGwAIABSAEcAQgAgAGcAZQBu
+AGUAcgBpAGMAQQBsAGwAZwBlAG0AZQBpAG4AZQBzACAAUgBHAEIALQBQAHIAbwBmAGkAbMd8vBgAIABS
+AEcAQgAg1QS4XNMMx3xmbpAaACAAUgBHAEIAIGPPj/Blh072TgCCLAAgAFIARwBCACAw1zDtMNUwoTCk
+MOsDkwO1A70DuQO6A8wAIAPAA8EDvwPGA68DuwAgAFIARwBCAFAAZQByAGYAaQBsACAAUgBHAEIAIABn
+AGUAbgDpAHIAaQBjAG8AQQBsAGcAZQBtAGUAZQBuACAAUgBHAEIALQBwAHIAbwBmAGkAZQBsDkIOGw4j
+DkQOHw4lDkwAIABSAEcAQgAgDhcOMQ5IDicORA4bAEcAZQBuAGUAbAAgAFIARwBCACAAUAByAG8AZgBp
+AGwAaQBZAGwAZQBpAG4AZQBuACAAUgBHAEIALQBwAHIAbwBmAGkAaQBsAGkARwBlAG4AZQByAGkBDQBr
+AGkAIABSAEcAQgAgAHAAcgBvAGYAaQBsAFUAbgBpAHcAZQByAHMAYQBsAG4AeQAgAHAAcgBvAGYAaQBs
+ACAAUgBHAEIEHgQxBEkEOAQ5ACAEPwRABD4ERAQ4BDsETAAgAFIARwBCBkUGRAZBACAGKgY5BjEGSgZB
+ACAAUgBHAEIAIAYnBkQGOQYnBkUARwBlAG4AZQByAGkAYwAgAFIARwBCACAAUAByAG8AZgBpAGwAZXRl
+eHQAAAAAQ29weXJpZ2h0IDIwMDcgQXBwbGUgSW5jLiwgYWxsIHJpZ2h0cyByZXNlcnZlZC4AWFlaIAAA
+AAAAAPNSAAEAAAABFs9YWVogAAAAAAAAdE0AAD3uAAAD0FhZWiAAAAAAAABadQAArHMAABc0WFlaIAAA
+AAAAACgaAAAVnwAAuDZjdXJ2AAAAAAAAAAEBzQAAc2YzMgAAAAAAAQxCAAAF3v//8yYAAAeSAAD9kf//
++6L///2jAAAD3AAAwGzSKywtLlokY2xhc3NuYW1lWCRjbGFzc2VzXxAQTlNCaXRtYXBJbWFnZVJlcKMt
+LzBaTlNJbWFnZVJlcFhOU09iamVjdNIrLDIzV05TQXJyYXmiMjDSKyw1Nl5OU011dGFibGVBcnJheaM1
+MjDVODk6Ow88PT4/QFdOU1doaXRlXE5TQ29tcG9uZW50c1xOU0NvbG9yU3BhY2VfEBJOU0N1c3RvbUNv
+bG9yU3BhY2VEMCAwAEMwIDAQA4AMgA/UQkNED0VGR0hUTlNJRFVOU0lDQ1dOU01vZGVsEAmADRAAgA5P
+ERGcAAARnGFwcGwCAAAAbW50ckdSQVlYWVogB9wACAAXAA8ALgAPYWNzcEFQUEwAAAAAbm9uZQAAAAAA
+AAAAAAAAAAAAAAAAAPbWAAEAAAAA0y1hcHBsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAFZGVzYwAAAMAAAAB5ZHNjbQAAATwAAAgaY3BydAAACVgAAAAjd3RwdAAACXwA
+AAAUa1RSQwAACZAAAAgMZGVzYwAAAAAAAAAfR2VuZXJpYyBHcmF5IEdhbW1hIDIuMiBQcm9maWxlAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAG1sdWMAAAAAAAAAHwAAAAxza1NLAAAALgAAAYRkYURLAAAAOgAAAbJj
+YUVTAAAAOAAAAex2aVZOAAAAQAAAAiRwdEJSAAAASgAAAmR1a1VBAAAALAAAAq5mckZVAAAAPgAAAtpo
+dUhVAAAANAAAAxh6aFRXAAAAGgAAA0xrb0tSAAAAIgAAA2ZuYk5PAAAAOgAAA4hjc0NaAAAAKAAAA8Jo
+ZUlMAAAAJAAAA+pyb1JPAAAAKgAABA5kZURFAAAATgAABDhpdElUAAAATgAABIZzdlNFAAAAOAAABNR6
+aENOAAAAGgAABQxqYUpQAAAAJgAABSZlbEdSAAAAKgAABUxwdFBPAAAAUgAABXZubE5MAAAAQAAABchl
+c0VTAAAATAAABgh0aFRIAAAAMgAABlR0clRSAAAAJAAABoZmaUZJAAAARgAABqpockhSAAAAPgAABvBw
+bFBMAAAASgAABy5hckVHAAAALAAAB3hydVJVAAAAOgAAB6RlblVTAAAAPAAAB94AVgFhAGUAbwBiAGUA
+YwBuAOEAIABzAGkAdgDhACAAZwBhAG0AYQAgADIALAAyAEcAZQBuAGUAcgBpAHMAawAgAGcAcgDlACAA
+MgAsADIAIABnAGEAbQBtAGEALQBwAHIAbwBmAGkAbABHAGEAbQBtAGEAIABkAGUAIABnAHIAaQBzAG8A
+cwAgAGcAZQBuAOgAcgBpAGMAYQAgADIALgAyAEMepQB1ACAAaADsAG4AaAAgAE0A4AB1ACAAeADhAG0A
+IABDAGgAdQBuAGcAIABHAGEAbQBtAGEAIAAyAC4AMgBQAGUAcgBmAGkAbAAgAEcAZQBuAOkAcgBpAGMA
+bwAgAGQAYQAgAEcAYQBtAGEAIABkAGUAIABDAGkAbgB6AGEAcwAgADIALAAyBBcEMAQzBDAEOwRMBD0E
+MAAgAEcAcgBhAHkALQQzBDAEPAQwACAAMgAuADIAUAByAG8AZgBpAGwAIABnAOkAbgDpAHIAaQBxAHUA
+ZQAgAGcAcgBpAHMAIABnAGEAbQBtAGEAIAAyACwAMgDBAGwAdABhAGwA4QBuAG8AcwAgAHMAegD8AHIA
+awBlACAAZwBhAG0AbQBhACAAMgAuADKQGnUocHCWjlFJXqYAMgAuADKCcl9pY8+P8Md8vBgAINaMwMkA
+IKwQucgAIAAyAC4AMgAg1QS4XNMMx3wARwBlAG4AZQByAGkAcwBrACAAZwByAOUAIABnAGEAbQBtAGEA
+IAAyACwAMgAtAHAAcgBvAGYAaQBsAE8AYgBlAGMAbgDhACABYQBlAGQA4QAgAGcAYQBtAGEAIAAyAC4A
+MgXSBdAF3gXUACAF0AXkBdUF6AAgBdsF3AXcBdkAIAAyAC4AMgBHAGEAbQBhACAAZwByAGkAIABnAGUA
+bgBlAHIAaQBjAQMAIAAyACwAMgBBAGwAbABnAGUAbQBlAGkAbgBlAHMAIABHAHIAYQB1AHMAdAB1AGYA
+ZQBuAC0AUAByAG8AZgBpAGwAIABHAGEAbQBtAGEAIAAyACwAMgBQAHIAbwBmAGkAbABvACAAZwByAGkA
+ZwBpAG8AIABnAGUAbgBlAHIAaQBjAG8AIABkAGUAbABsAGEAIABnAGEAbQBtAGEAIAAyACwAMgBHAGUA
+bgBlAHIAaQBzAGsAIABnAHIA5QAgADIALAAyACAAZwBhAG0AbQBhAHAAcgBvAGYAaQBsZm6QGnBwXqZ8
++2VwADIALgAyY8+P8GWHTvZOAIIsMLAw7DCkMKww8zDeACAAMgAuADIAIDDXMO0w1TChMKQw6wOTA7UD
+vQO5A7oDzAAgA5MDugPBA7kAIAOTA6wDvAO8A7EAIAAyAC4AMgBQAGUAcgBmAGkAbAAgAGcAZQBuAOkA
+cgBpAGMAbwAgAGQAZQAgAGMAaQBuAHoAZQBuAHQAbwBzACAAZABhACAARwBhAG0AbQBhACAAMgAsADIA
+QQBsAGcAZQBtAGUAZQBuACAAZwByAGkAagBzACAAZwBhAG0AbQBhACAAMgAsADIALQBwAHIAbwBmAGkA
+ZQBsAFAAZQByAGYAaQBsACAAZwBlAG4A6QByAGkAYwBvACAAZABlACAAZwBhAG0AbQBhACAAZABlACAA
+ZwByAGkAcwBlAHMAIAAyACwAMg4jDjEOBw4qDjUOQQ4BDiEOIQ4yDkAOAQ4jDiIOTA4XDjEOSA4nDkQO
+GwAgADIALgAyAEcAZQBuAGUAbAAgAEcAcgBpACAARwBhAG0AYQAgADIALAAyAFkAbABlAGkAbgBlAG4A
+IABoAGEAcgBtAGEAYQBuACAAZwBhAG0AbQBhACAAMgAsADIAIAAtAHAAcgBvAGYAaQBpAGwAaQBHAGUA
+bgBlAHIAaQENAGsAaQAgAEcAcgBhAHkAIABHAGEAbQBtAGEAIAAyAC4AMgAgAHAAcgBvAGYAaQBsAFUA
+bgBpAHcAZQByAHMAYQBsAG4AeQAgAHAAcgBvAGYAaQBsACAAcwB6AGEAcgBvAVsAYwBpACAAZwBhAG0A
+bQBhACAAMgAsADIGOgYnBkUGJwAgADIALgAyACAGRAZIBkYAIAYxBkUGJwYvBkoAIAY5BicGRQQeBDEE
+SQQwBE8AIARBBDUEQAQwBE8AIAQzBDAEPAQ8BDAAIAAyACwAMgAtBD8EQAQ+BEQEOAQ7BEwARwBlAG4A
+ZQByAGkAYwAgAEcAcgBhAHkAIABHAGEAbQBtAGEAIAAyAC4AMgAgAFAAcgBvAGYAaQBsAGUAAHRleHQA
+AAAAQ29weXJpZ2h0IEFwcGxlIEluYy4sIDIwMTIAAFhZWiAAAAAAAADzUQABAAAAARbMY3VydgAAAAAA
+AAQAAAAABQAKAA8AFAAZAB4AIwAoAC0AMgA3ADsAQABFAEoATwBUAFkAXgBjAGgAbQByAHcAfACBAIYA
+iwCQAJUAmgCfAKQAqQCuALIAtwC8AMEAxgDLANAA1QDbAOAA5QDrAPAA9gD7AQEBBwENARMBGQEfASUB
+KwEyATgBPgFFAUwBUgFZAWABZwFuAXUBfAGDAYsBkgGaAaEBqQGxAbkBwQHJAdEB2QHhAekB8gH6AgMC
+DAIUAh0CJgIvAjgCQQJLAlQCXQJnAnECegKEAo4CmAKiAqwCtgLBAssC1QLgAusC9QMAAwsDFgMhAy0D
+OANDA08DWgNmA3IDfgOKA5YDogOuA7oDxwPTA+AD7AP5BAYEEwQgBC0EOwRIBFUEYwRxBH4EjASaBKgE
+tgTEBNME4QTwBP4FDQUcBSsFOgVJBVgFZwV3BYYFlgWmBbUFxQXVBeUF9gYGBhYGJwY3BkgGWQZqBnsG
+jAadBq8GwAbRBuMG9QcHBxkHKwc9B08HYQd0B4YHmQesB78H0gflB/gICwgfCDIIRghaCG4IggiWCKoI
+vgjSCOcI+wkQCSUJOglPCWQJeQmPCaQJugnPCeUJ+woRCicKPQpUCmoKgQqYCq4KxQrcCvMLCwsiCzkL
+UQtpC4ALmAuwC8gL4Qv5DBIMKgxDDFwMdQyODKcMwAzZDPMNDQ0mDUANWg10DY4NqQ3DDd4N+A4TDi4O
+SQ5kDn8Omw62DtIO7g8JDyUPQQ9eD3oPlg+zD88P7BAJECYQQxBhEH4QmxC5ENcQ9RETETERTxFtEYwR
+qhHJEegSBxImEkUSZBKEEqMSwxLjEwMTIxNDE2MTgxOkE8UT5RQGFCcUSRRqFIsUrRTOFPAVEhU0FVYV
+eBWbFb0V4BYDFiYWSRZsFo8WshbWFvoXHRdBF2UXiReuF9IX9xgbGEAYZRiKGK8Y1Rj6GSAZRRlrGZEZ
+txndGgQaKhpRGncanhrFGuwbFBs7G2MbihuyG9ocAhwqHFIcexyjHMwc9R0eHUcdcB2ZHcMd7B4WHkAe
+ah6UHr4e6R8THz4faR+UH78f6iAVIEEgbCCYIMQg8CEcIUghdSGhIc4h+yInIlUigiKvIt0jCiM4I2Yj
+lCPCI/AkHyRNJHwkqyTaJQklOCVoJZclxyX3JicmVyaHJrcm6CcYJ0kneierJ9woDSg/KHEooijUKQYp
+OClrKZ0p0CoCKjUqaCqbKs8rAis2K2krnSvRLAUsOSxuLKIs1y0MLUEtdi2rLeEuFi5MLoIuty7uLyQv
+Wi+RL8cv/jA1MGwwpDDbMRIxSjGCMbox8jIqMmMymzLUMw0zRjN/M7gz8TQrNGU0njTYNRM1TTWHNcI1
+/TY3NnI2rjbpNyQ3YDecN9c4FDhQOIw4yDkFOUI5fzm8Ofk6Njp0OrI67zstO2s7qjvoPCc8ZTykPOM9
+Ij1hPaE94D4gPmA+oD7gPyE/YT+iP+JAI0BkQKZA50EpQWpBrEHuQjBCckK1QvdDOkN9Q8BEA0RHRIpE
+zkUSRVVFmkXeRiJGZ0arRvBHNUd7R8BIBUhLSJFI10kdSWNJqUnwSjdKfUrESwxLU0uaS+JMKkxyTLpN
+Ak1KTZNN3E4lTm5Ot08AT0lPk0/dUCdQcVC7UQZRUFGbUeZSMVJ8UsdTE1NfU6pT9lRCVI9U21UoVXVV
+wlYPVlxWqVb3V0RXklfgWC9YfVjLWRpZaVm4WgdaVlqmWvVbRVuVW+VcNVyGXNZdJ114XcleGl5sXr1f
+D19hX7NgBWBXYKpg/GFPYaJh9WJJYpxi8GNDY5dj62RAZJRk6WU9ZZJl52Y9ZpJm6Gc9Z5Nn6Wg/aJZo
+7GlDaZpp8WpIap9q92tPa6dr/2xXbK9tCG1gbbluEm5rbsRvHm94b9FwK3CGcOBxOnGVcfByS3KmcwFz
+XXO4dBR0cHTMdSh1hXXhdj52m3b4d1Z3s3gReG54zHkqeYl553pGeqV7BHtje8J8IXyBfOF9QX2hfgF+
+Yn7CfyN/hH/lgEeAqIEKgWuBzYIwgpKC9INXg7qEHYSAhOOFR4Wrhg6GcobXhzuHn4gEiGmIzokziZmJ
+/opkisqLMIuWi/yMY4zKjTGNmI3/jmaOzo82j56QBpBukNaRP5GokhGSepLjk02TtpQglIqU9JVflcmW
+NJaflwqXdZfgmEyYuJkkmZCZ/JpomtWbQpuvnByciZz3nWSd0p5Anq6fHZ+Ln/qgaaDYoUehtqImopaj
+BqN2o+akVqTHpTilqaYapoum/adup+CoUqjEqTepqaocqo+rAqt1q+msXKzQrUStuK4trqGvFq+LsACw
+dbDqsWCx1rJLssKzOLOutCW0nLUTtYq2AbZ5tvC3aLfguFm40blKucK6O7q1uy67p7whvJu9Fb2Pvgq+
+hL7/v3q/9cBwwOzBZ8Hjwl/C28NYw9TEUcTOxUvFyMZGxsPHQce/yD3IvMk6ybnKOMq3yzbLtsw1zLXN
+Nc21zjbOts83z7jQOdC60TzRvtI/0sHTRNPG1EnUy9VO1dHWVdbY11zX4Nhk2OjZbNnx2nba+9uA3AXc
+it0Q3ZbeHN6i3ynfr+A24L3hROHM4lPi2+Nj4+vkc+T85YTmDeaW5x/nqegy6LzpRunQ6lvq5etw6/vs
+hu0R7ZzuKO6070DvzPBY8OXxcvH/8ozzGfOn9DT0wvVQ9d72bfb794r4Gfio+Tj5x/pX+uf7d/wH/Jj9
+Kf26/kv+3P9t///SKyxLTFxOU0NvbG9yU3BhY2WiTTBcTlNDb2xvclNwYWNl0issT1BXTlNDb2xvcqJP
+MNIrLFJTV05TSW1hZ2WiUjAACAARABoAJAApADIANwBJAEwAUQBTAGcAbQB6AIEAkACXAKQAqwCzALUA
+twC5AL4AwADCAMoAzwDaANwA3gDgAOUA6ADqAOwA7gD1AQwBKAEqASwMAgwHDBIMGwwuDDIMPQxGDEsM
+UwxWDFsMagxuDHkMgQyODJsMsAy1DLkMuwy9DL8MyAzNDNMM2wzdDN8M4QzjHoMeiB6VHpgepR6qHrIe
+tR66HsIAAAAAAAACAQAAAAAAAABUAAAAAAAAAAAAAAAAAAAexQ
+</mutableData>
+        </image>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

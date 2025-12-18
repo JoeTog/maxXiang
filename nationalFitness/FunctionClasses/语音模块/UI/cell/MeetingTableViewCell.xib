@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14113" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14088"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="MeetingTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="60"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="59.5"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="语音背景tableviewcell" translatesAutoresizingMaskIntoConstraints="NO" id="91U-e2-4sP">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="59.5"/>
+                    </imageView>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="勋章" translatesAutoresizingMaskIntoConstraints="NO" id="jqo-hu-U1e" customClass="NFShowImageView">
+                        <rect key="frame" x="10" y="17.5" width="25" height="25"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="25" id="jO0-6Y-Fjo"/>
+                            <constraint firstAttribute="width" constant="25" id="shd-dC-mJu"/>
+                        </constraints>
+                    </imageView>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="图片" translatesAutoresizingMaskIntoConstraints="NO" id="JoM-G4-ZrP" customClass="NFShowImageView">
+                        <rect key="frame" x="45" y="7.5" width="45" height="45"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="45" id="8gf-Lw-aNN"/>
+                            <constraint firstAttribute="width" constant="45" id="blS-cB-3wE"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="快乐就好" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="e8I-FO-fHv">
+                        <rect key="frame" x="100" y="7.5" width="53.5" height="16"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="勋章" translatesAutoresizingMaskIntoConstraints="NO" id="3x0-gE-E3o" customClass="NFShowImageView">
+                        <rect key="frame" x="100" y="28.5" width="24" height="24"/>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="18026493星币" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zxM-pW-tq5">
+                        <rect key="frame" x="208" y="21.5" width="102" height="18"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                        <color key="textColor" red="0.99607843139999996" green="0.83529411760000005" blue="0.51764705879999995" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="91U-e2-4sP" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="97n-JN-Mea"/>
+                    <constraint firstItem="3x0-gE-E3o" firstAttribute="bottom" secondItem="JoM-G4-ZrP" secondAttribute="bottom" id="ElZ-a8-7FB"/>
+                    <constraint firstItem="91U-e2-4sP" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="FLs-WN-SyV"/>
+                    <constraint firstItem="jqo-hu-U1e" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="GOL-O9-CuC"/>
+                    <constraint firstItem="JoM-G4-ZrP" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="Zuf-yK-qco"/>
+                    <constraint firstItem="e8I-FO-fHv" firstAttribute="leading" secondItem="JoM-G4-ZrP" secondAttribute="trailing" constant="10" id="dKb-yg-y0N"/>
+                    <constraint firstItem="zxM-pW-tq5" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="frm-ky-6Of"/>
+                    <constraint firstItem="JoM-G4-ZrP" firstAttribute="leading" secondItem="jqo-hu-U1e" secondAttribute="trailing" constant="10" id="gne-Y0-ydJ"/>
+                    <constraint firstAttribute="trailing" secondItem="zxM-pW-tq5" secondAttribute="trailing" constant="10" id="hf4-rC-YKI"/>
+                    <constraint firstAttribute="trailing" secondItem="91U-e2-4sP" secondAttribute="trailing" id="hj3-S3-0UA"/>
+                    <constraint firstItem="3x0-gE-E3o" firstAttribute="leading" secondItem="e8I-FO-fHv" secondAttribute="leading" id="leN-Oq-D63"/>
+                    <constraint firstItem="e8I-FO-fHv" firstAttribute="top" secondItem="JoM-G4-ZrP" secondAttribute="top" id="qiM-al-MyS"/>
+                    <constraint firstAttribute="bottom" secondItem="91U-e2-4sP" secondAttribute="bottom" id="rRR-El-jZN"/>
+                    <constraint firstItem="jqo-hu-U1e" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="uRD-1K-5uo"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="backgroundimageV" destination="91U-e2-4sP" id="daK-Vk-fTF"/>
+                <outlet property="earnlabel" destination="zxM-pW-tq5" id="9Kt-DV-P2t"/>
+                <outlet property="headImageV" destination="JoM-G4-ZrP" id="ymn-BZ-9EH"/>
+                <outlet property="markImageV" destination="3x0-gE-E3o" id="r0i-1n-k00"/>
+                <outlet property="nickNameLabel" destination="e8I-FO-fHv" id="BoO-AJ-SYx"/>
+                <outlet property="xunZhangImageV" destination="jqo-hu-U1e" id="tqM-P8-ADs"/>
+            </connections>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="勋章" width="24" height="24"/>
+        <image name="图片" width="230" height="230"/>
+        <image name="语音背景tableviewcell" width="495" height="100"/>
+    </resources>
+</document>
