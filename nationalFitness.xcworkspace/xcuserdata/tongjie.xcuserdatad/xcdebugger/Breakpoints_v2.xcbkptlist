@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "5DAA2596-8FCE-41AA-A79C-D42B7F99E1CB"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A04CDC6A-A406-4ACF-B34C-A7A1FBE64DAC"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "nationalFitness/FunctionClasses/&#x767b;&#x9646;/UI/ForgetPassWordViewController.m"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1154"
+            endingLineNumber = "1154"
+            landmarkName = "-puzzleVerifyViewVerifyIsSuc:"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "A04CDC6A-A406-4ACF-B34C-A7A1FBE64DAC - d0b6a8061ec6db23"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "-[ForgetPassWordViewController puzzleVerifyViewVerifyIsSuc:]"
+                  moduleName = "nationalFitness"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tongjie/Desktop/%E6%BC%AB%E8%B1%A1/nationalFitness/FunctionClasses/%E7%99%BB%E9%99%86/UI/ForgetPassWordViewController.m"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1154"
+                  endingLineNumber = "1154"
+                  offsetFromSymbolStart = "26">
+               </Location>
+               <Location
+                  uuid = "A04CDC6A-A406-4ACF-B34C-A7A1FBE64DAC - d0b6a8061ec6db23"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "-[ForgetPassWordViewController puzzleVerifyViewVerifyIsSuc:]"
+                  moduleName = "nationalFitness"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tongjie/Desktop/%E6%BC%AB%E8%B1%A1/nationalFitness/FunctionClasses/%E7%99%BB%E9%99%86/UI/ForgetPassWordViewController.m"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1154"
+                  endingLineNumber = "1154"
+                  offsetFromSymbolStart = "36">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9DA544F1-92AE-46E6-B33F-538485F78C6B"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "nationalFitness/FunctionClasses/&#x767b;&#x9646;/UI/&#x5fd8;&#x8bb0;&#x5bc6;&#x7801;/ResetPassWordTableViewController.m"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "375"
+            endingLineNumber = "375"
+            landmarkName = "-puzzleVerifyViewVerifyIsSuc:"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "9DA544F1-92AE-46E6-B33F-538485F78C6B - fe661840de47e416"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "__64-[ResetPassWordTableViewController puzzleVerifyViewVerifyIsSuc:]_block_invoke_2"
+                  moduleName = "nationalFitness"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tongjie/Desktop/%E6%BC%AB%E8%B1%A1/nationalFitness/FunctionClasses/%E7%99%BB%E9%99%86/UI/%E5%BF%98%E8%AE%B0%E5%AF%86%E7%A0%81/ResetPassWordTableViewController.m"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "375"
+                  endingLineNumber = "375"
+                  offsetFromSymbolStart = "26">
+               </Location>
+               <Location
+                  uuid = "9DA544F1-92AE-46E6-B33F-538485F78C6B - fe661840de47e416"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "__64-[ResetPassWordTableViewController puzzleVerifyViewVerifyIsSuc:]_block_invoke_2"
+                  moduleName = "nationalFitness"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tongjie/Desktop/%E6%BC%AB%E8%B1%A1/nationalFitness/FunctionClasses/%E7%99%BB%E9%99%86/UI/%E5%BF%98%E8%AE%B0%E5%AF%86%E7%A0%81/ResetPassWordTableViewController.m"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "375"
+                  endingLineNumber = "375"
+                  offsetFromSymbolStart = "28">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5648DD38-F8B6-4E3D-A0E1-87E1833FA288"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "nationalFitness/FunctionClasses/&#x72ec;&#x7acb;&#x6a21;&#x5757;/&#x670d;&#x52a1;&#x6761;&#x6b3e;/tulongViewController.m"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "43"
+            endingLineNumber = "43"
+            landmarkName = "-viewDidLoad"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "5648DD38-F8B6-4E3D-A0E1-87E1833FA288 - e63243dbe2179a2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "-[tulongViewController viewDidLoad]"
+                  moduleName = "nationalFitness"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tongjie/Desktop/%E6%BC%AB%E8%B1%A1/nationalFitness/FunctionClasses/%E7%8B%AC%E7%AB%8B%E6%A8%A1%E5%9D%97/%E6%9C%8D%E5%8A%A1%E6%9D%A1%E6%AC%BE/tulongViewController.m"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "43"
+                  endingLineNumber = "43"
+                  offsetFromSymbolStart = "86">
+               </Location>
+               <Location
+                  uuid = "5648DD38-F8B6-4E3D-A0E1-87E1833FA288 - e63243dbe2179a2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "-[tulongViewController viewDidLoad]"
+                  moduleName = "nationalFitness"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tongjie/Desktop/%E6%BC%AB%E8%B1%A1/nationalFitness/FunctionClasses/%E7%8B%AC%E7%AB%8B%E6%A8%A1%E5%9D%97/%E6%9C%8D%E5%8A%A1%E6%9D%A1%E6%AC%BE/tulongViewController.m"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "43"
+                  endingLineNumber = "43"
+                  offsetFromSymbolStart = "100">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
